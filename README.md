@@ -2,9 +2,9 @@
 
 **I build AI and data tools that help public health officials in India make decisions.**
 
-I work where technology meets public policy: turning complex government data into tools that people can question, check, and use. My background is in geoinformatics, field research, and impact evaluation.
+I work where technology meets public policy: turning complex government data into tools that people can question, check, and use. My background is in engineering, research, and impact evaluation.
 
-I am currently a Consultant in Applied AI with the William J. Clinton Foundation (WJCF), the India affiliate of the Clinton Health Access Initiative (CHAI), based at India's National Health Authority.
+I work at the Clinton Health Access Initiative and also serve as an Applied AI Consultant with India's National Health Authority, where I see how AI principles meet real public systems. I aim to turn AI ethics into practical policy that enables innovation and protects the public interest.
 
 [Harvard CGA profile](https://gis.harvard.edu/people/mohit-chaurasiya) · [ORCID](https://orcid.org/0009-0008-8323-3964) · [Email](mailto:mohitchaurasiya1@gmail.com)
 
