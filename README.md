@@ -45,13 +45,6 @@ The code for these projects is private because they work with government health 
 | **HMIS AI Analytics Agent** | Answers text and voice questions about health data on WhatsApp | Used by 70+ immunization officers and partners across all 38 districts of Bihar |
 | **Job-support agents for health workers** | Answers questions from training material on WhatsApp, in several languages and with sources | Built for routine immunization and sickle cell disease, with a field pilot planned |
 
-## How I work
-
-- **Privacy comes first.** Personal data stays out of public code, and small numbers that could identify someone should not be published.
-- **Show the working.** Users should be able to see and question the assumptions behind a number.
-- **AI answers need limits.** A tool should show its sources, stay within its subject, and control who can see what.
-- **Start with the decision.** I begin with the choice an official has to make, then build the tool around it.
-
 ## Research and policy writing
 
 **Immunization and health systems**
