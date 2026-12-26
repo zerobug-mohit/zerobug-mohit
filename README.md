@@ -6,7 +6,7 @@ I work where technology meets public policy: turning complex government data int
 
 I am currently a Consultant in Applied AI with the William J. Clinton Foundation (WJCF), the India affiliate of the Clinton Health Access Initiative (CHAI), based at India's National Health Authority.
 
-[Harvard CGA profile](https://gis.harvard.edu/people/mohit-chaurasiya) · [ResearchGate](https://www.researchgate.net/profile/Mohit-Chaurasiya) · [Email](mailto:mohitchaurasiya1@gmail.com)
+[Harvard CGA profile](https://gis.harvard.edu/people/mohit-chaurasiya) · [ORCID](https://orcid.org/0009-0008-8323-3964) · [Email](mailto:mohitchaurasiya1@gmail.com)
 
 ## Tools you can try
 
@@ -66,7 +66,7 @@ The code for these projects is private because they work with government health 
 - **[The interplay of SDGs and climate action](https://doi.org/10.1016/j.pce.2025.103939)**<br>How regional income relates to progress on climate goals. First author, *Physics and Chemistry of the Earth*, 2025.
 - **[Deep learning for population shifts and flood patterns in the Sundarbans](https://doi.org/10.2166/hydro.2025.203)**<br>Combines population and flood mapping in a vulnerable delta. First author, *Journal of Hydroinformatics*, 2025.
 
-[See all publications on ResearchGate](https://www.researchgate.net/profile/Mohit-Chaurasiya)
+[See my papers on ORCID](https://orcid.org/0009-0008-8323-3964)
 
 ## Tools and methods
 
