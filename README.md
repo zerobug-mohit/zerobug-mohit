@@ -21,13 +21,13 @@ Each one runs in your browser. There is nothing to install and no login.
       <p><a href="https://zerobug-mohit.github.io/NFHS-Atlas/">Open the tool</a> · <a href="https://github.com/zerobug-mohit/NFHS-Atlas">Code</a></p>
     </td>
     <td width="33%" valign="top">
-      <a href="https://zerobug-mohit.github.io/OxyCost/"><img src="assets/oxycost.png" alt="OxyCost: the start page, showing three steps from oxygen need to supply to cost"></a>
+      <a href="https://zerobug-mohit.github.io/OxyCost/"><img src="assets/oxycost.png" alt="OxyCost: oxygen inputs for a district beside the yearly budget and a chart of cost by source"></a>
       <h3>OxyCost</h3>
       <p><b>What is the most affordable way to supply medical oxygen?</b><br>Compares four oxygen sources for a single facility, and estimates budgets for a district or state.</p>
       <p><a href="https://zerobug-mohit.github.io/OxyCost/">Open the tool</a> · <a href="https://github.com/zerobug-mohit/OxyCost">Code</a></p>
     </td>
     <td width="33%" valign="top">
-      <a href="https://zerobug-mohit.github.io/cpap-demand-forecasting/"><img src="assets/cpap-demand.png" alt="CPAP Demand Estimation and Forecasting: the start page, listing ways to estimate demand"></a>
+      <a href="https://zerobug-mohit.github.io/cpap-demand-forecasting/"><img src="assets/cpap-demand.png" alt="CPAP Demand: forecast inputs beside four scenarios and a chart of machines in use up to 2036"></a>
       <h3>CPAP Demand</h3>
       <p><b>How many breathing-support machines do India's newborns need?</b><br>Puts five ways of estimating demand side by side, then forecasts the next 5 to 12 years.</p>
       <p><a href="https://zerobug-mohit.github.io/cpap-demand-forecasting/">Open the tool</a> · <a href="https://github.com/zerobug-mohit/cpap-demand-forecasting">Code</a></p>
